@@ -1,0 +1,363 @@
+/* Base Reset & Variables */
+:root {
+  --bg-cream: #FAF7F2;
+  --surface-white: #FFFFFF;
+  --primary-green: #2C4A3E;
+  --primary-hover: #1E352B;
+  --accent-gold: #C88A3B;
+  --text-dark: #2B2B2B;
+  --text-muted: #666666;
+  --border-light: #E6DFD3;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+h1, h2, h3, .logo {
+  font-family: 'Merriweather', serif;
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--surface-white);
+  border-bottom: 1px solid var(--border-light);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 75px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-green);
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--accent-gold);
+}
+
+.nav-links .btn-nav {
+  background-color: var(--primary-green);
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 6px;
+}
+
+.nav-links .btn-nav:hover {
+  background-color: var(--primary-hover);
+  color: #fff;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(rgba(44, 74, 62, 0.78), rgba(44, 74, 62, 0.78)), 
+              url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 130px 20px;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  margin-bottom: 35px;
+  color: #EAEAEA;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent-gold);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #B0762E;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+}
+
+.btn-secondary:hover {
+  background-color: #fff;
+  color: var(--primary-green);
+}
+
+/* Featured Books */
+.featured {
+  padding: 80px 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--primary-green);
+  margin-bottom: 45px;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+}
+
+.book-card {
+  background: var(--surface-white);
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+.book-cover img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.book-info {
+  padding: 20px;
+}
+
+.genre-tag {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent-gold);
+  font-weight: 600;
+}
+
+.book-info h3 {
+  font-size: 1.15rem;
+  margin: 8px 0 4px;
+}
+
+.author {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--primary-green);
+}
+
+.btn-cart {
+  background-color: var(--primary-green);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-cart:hover {
+  background-color: var(--primary-hover);
+}
+
+/* Categories Section */
+.categories {
+  background-color: #F2ECE1;
+  padding: 70px 0;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.category-card {
+  background: var(--surface-white);
+  padding: 25px 15px;
+  text-align: center;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--primary-green);
+  font-weight: 600;
+  border: 1px solid var(--border-light);
+  transition: all 0.2s;
+}
+
+.category-card:hover {
+  background: var(--primary-green);
+  color: #fff;
+  border-color: var(--primary-green);
+}
+
+/* Newsletter Section */
+.newsletter {
+  padding: 80px 20px;
+}
+
+.newsletter-box {
+  background: var(--primary-green);
+  color: #fff;
+  padding: 60px 30px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.newsletter-box h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.newsletter-box p {
+  color: #E0E7E4;
+  margin-bottom: 30px;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.newsletter-form input {
+  padding: 12px 16px;
+  width: 320px;
+  max-width: 100%;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.95rem;
+}
+
+/* Footer */
+footer {
+  background-color: #1F342C;
+  color: #D1DBD6;
+  padding: 30px 0;
+  font-size: 0.9rem;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #D1DBD6;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+/* Mobile Responsive Adjustments */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  
+  .nav-links {
+    display: none; /* Keeps mobile header clean; JS can toggle a menu here */
+  }
+  
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}

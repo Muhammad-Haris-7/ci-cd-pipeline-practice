@@ -1,0 +1,28 @@
+{
+  "name": "ci-cd-pipeline-practice",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Muhammad-Haris-7/ci-cd-pipeline-practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Muhammad-Haris-7/ci-cd-pipeline-practice/issues"
+  },
+  "homepage": "https://github.com/Muhammad-Haris-7/ci-cd-pipeline-practice#readme",
+  "devDependencies": {
+    "htmlhint": "^1.9.2",
+    "parcel": "^2.16.4",
+    "stylelint": "^18.3.0"
+  }
+}
